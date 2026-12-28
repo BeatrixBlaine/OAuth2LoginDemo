@@ -27,6 +27,9 @@ public class SecurityConfig {
         return http.build();
     }
 
+    // Manually register app to github and facebook auth server
+
+    /*
     @Bean
     public ClientRegistrationRepository clientRegistrationRepository() {
         ClientRegistration github = githubClientRegistration();
@@ -36,8 +39,8 @@ public class SecurityConfig {
 
     private ClientRegistration githubClientRegistration() {
         return CommonOAuth2Provider.GITHUB.getBuilder("github")
-                .clientId("")
-                .clientSecret("")
+                .clientId("") // client Id
+                .clientSecret("") // client Secret
                 .build();
     }
 
@@ -46,6 +49,6 @@ public class SecurityConfig {
                 .clientId("")
                 .clientSecret("")
                 .build();
-    }
+    } */
 
 }
